@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+backups/
+.env
+cards_test_tmp.json
+profile.json
+cards.json
+cards_test.json
+cards_labeled.json

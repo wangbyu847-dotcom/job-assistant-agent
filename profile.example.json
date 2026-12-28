@@ -1,0 +1,6 @@
+{
+  "years_of_experience": 2,
+  "english_level": "四级",
+  "english_fluent": false,
+  "_note": "虚构示例档案：请复制本文件为 profile.json 并填写真实条件（profile.json 已在 .gitignore 中排除）。english_level 可选：没过四级 / 四级 / 六级；english_fluent 表示英语是否流利且可作工作语言（true / false）。"
+}
